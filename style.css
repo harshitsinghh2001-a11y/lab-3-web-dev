@@ -1,5 +1,4 @@
 
-/* Basic Reset */
 * {
     margin: 0;
     padding: 0;
@@ -7,13 +6,10 @@
     font-family: Arial, sans-serif;
     scroll-behavior: smooth;
 }
-
 body {
     background: #0f172a;
     color: white;
 }
-
-/* Header */
 header {
     background: #1e293b;
     padding: 20px 8%;
@@ -21,36 +17,29 @@ header {
     top: 0;
     z-index: 100;
 }
-
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
 }
-
 .logo {
     color: #38bdf8;
     font-size: 28px;
 }
-
 .navbar ul {
     display: flex;
     list-style: none;
     gap: 25px;
 }
-
 .navbar a {
     color: white;
     text-decoration: none;
     transition: 0.3s;
 }
-
 .navbar a:hover {
     color: #38bdf8;
 }
-
-/* Hero Section */
 .hero {
     min-height: 85vh;
     display: flex;
@@ -59,41 +48,33 @@ header {
     padding: 60px 10%;
     gap: 40px;
 }
-
 .hero-content {
     max-width: 600px;
     animation: fadeIn 1.5s ease;
 }
-
 .hero-content h1 {
     font-size: clamp(35px, 5vw, 55px);
     margin: 10px 0;
 }
-
 .hero-content h2 {
     font-size: 25px;
     margin-bottom: 20px;
 }
-
 .hero-content span,
 .heading span {
     color: #38bdf8;
 }
-
 .hero-content p {
     line-height: 1.8;
     color: #cbd5e1;
     margin-bottom: 25px;
 }
-
 .hero-image img {
     width: min(350px, 100%);
     border-radius: 50%;
     border: 5px solid #38bdf8;
     box-shadow: 0 0 25px #38bdf8;
 }
-
-/* Button */
 .btn {
     display: inline-block;
     padding: 12px 28px;
@@ -104,38 +85,29 @@ header {
     font-weight: bold;
     transition: 0.3s;
 }
-
 .btn:hover {
     background: white;
     transform: scale(1.08);
 }
-
-/* Common Sections */
 .section {
     padding: 80px 10%;
     text-align: center;
 }
-
 .heading {
     font-size: 35px;
     margin-bottom: 35px;
 }
-
-/* About */
 .about p {
     max-width: 800px;
     margin: auto;
     line-height: 2;
     color: #cbd5e1;
 }
-
-/* Skills - CSS Grid */
 .skills-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
 }
-
 .skill {
     background: #1e293b;
     padding: 25px;
@@ -143,13 +115,10 @@ header {
     border: 1px solid #38bdf8;
     transition: 0.3s;
 }
-
 .skill:hover {
     transform: translateY(-8px);
     background: #075985;
 }
-
-/* Projects - CSS Grid */
 .project-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -162,36 +131,27 @@ header {
     border-radius: 15px;
     transition: 0.3s;
 }
-
 .project-card h3 {
     color: #38bdf8;
     margin-bottom: 15px;
 }
-
 .project-card p {
     color: #cbd5e1;
     line-height: 1.7;
 }
-
 .project-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 0 20px #38bdf8;
 }
-
-/* Contact */
 .contact p {
     margin: 15px;
     color: #cbd5e1;
 }
-
-/* Footer */
 footer {
     text-align: center;
     padding: 25px;
     background: #1e293b;
 }
-
-/* Animation */
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -203,14 +163,11 @@ footer {
         transform: translateY(0);
     }
 }
-
-/* Tablet Responsive */
 @media (max-width: 900px) {
     .hero {
         flex-direction: column;
         text-align: center;
     }
-
     .skills-container {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -219,8 +176,6 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 }
-
-/* Mobile Responsive */
 @media (max-width: 600px) {
     header {
         padding: 15px 5%;
